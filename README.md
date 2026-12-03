@@ -22,11 +22,14 @@
 
 ```text
 CP352005_68XXXXXXX-X/
+├── ASSIGNMENTS/
+│   └── ASS01/
+        └── CP352005_ASS01.pdf
 ├── LABORATORY/                    # โฟลเดอร์เก็บงานปฏิบัติการในห้องเรียน (Lab)
-│   ├── LAB01/                    # ปฏิบัติการที่ 1
+│   └── LAB01/                    # ปฏิบัติการที่ 1
 ├── CERTIFICATE/                   # โฟลเดอร์เก็บใบประกาศนียบัตร / หลักสูตรอบรม
 ├── .gitignore                     # ไฟล์กำหนดสิ่งที่ไม่ต้องการให้อัปโหลดขึ้น Git
-└── README.md                      # ไฟล์สรุปข้อมูลนักศึกษาและตารางติดตามการส่งงาน
+└──── README.md                      # ไฟล์สรุปข้อมูลนักศึกษาและตารางติดตามการส่งงาน
 ```
 
 ### รายละเอียดแต่ละโฟลเดอร์
@@ -41,7 +44,7 @@ CP352005_68XXXXXXX-X/
 ### 1. การบ้าน (Assignments)
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
-| **ASS01** | Assignment 1: Introduction to Network Topology | - | 🟡 In Progress | - |
+| **ASS01** | Assignment 1: Introduction to Network Topology | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | - | 🟡 In Progress | - |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
