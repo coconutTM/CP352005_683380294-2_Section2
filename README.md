@@ -1,18 +1,12 @@
 # CP352005 Computer Networks 🌐
-### Template Repository สำหรับส่งงานและรายงานผลการเรียนรู้
 
-> **คำชี้แจง:** Repository นี้เป็น **Template ตัวอย่าง** สำหรับนักศึกษารายวิชา **CP352005** ใช้เป็นแนวทางในการจัดโครงสร้างโฟลเดอร์ บันทึกประวัติการทำงาน และส่งงาน (Assignments, Labs และ Certificates) ผ่าน GitHub
-
----
 
 ## 👤 ข้อมูลนักศึกษา (Student Information)
-> *ให้นักศึกษาแก้ไขข้อมูลส่วนนี้ให้เป็นข้อมูลจริงของตนเอง*
 
 - **ชื่อ - นามสกุล:** นายธนกร มีฤทธิ์
 - **รหัสนักศึกษา:** 683380294-2
 - **กลุ่มเรียน (Section):** Section 2
 - **อีเมลมหาวิทยาลัย:** thanakon.m@kkumail.com
-
 
 ---
 
@@ -21,15 +15,18 @@
 การจัดวางไฟล์และโฟลเดอร์ใน Repository ควรจัดหมวดหมู่ให้ชัดเจนและเป็นระเบียบ ดังนี้:
 
 ```text
-CP352005_68XXXXXXX-X/
+CP352005_68XXXXXXX-X_Section2/
 ├── ASSIGNMENTS/
-│   └── ASS01/
-        └── CP352005_ASS01.pdf
-├── LABORATORY/                    # โฟลเดอร์เก็บงานปฏิบัติการในห้องเรียน (Lab)
-│   └── LAB01/                    # ปฏิบัติการที่ 1
-├── CERTIFICATE/                   # โฟลเดอร์เก็บใบประกาศนียบัตร / หลักสูตรอบรม
-├── .gitignore                     # ไฟล์กำหนดสิ่งที่ไม่ต้องการให้อัปโหลดขึ้น Git
-└──── README.md                      # ไฟล์สรุปข้อมูลนักศึกษาและตารางติดตามการส่งงาน
+│   ├── ASS01/
+│   │   └── CP352005_ASS01.pdf
+│   └── ASS02/
+│       ├── CP352005_ASS02.pdf
+│       └── Week1_Sample1.pkt
+├── LABORATORY/
+│   └── LAB01/                    
+├── CERTIFICATE/
+├── .gitignore 
+└──── README.md
 ```
 
 ### รายละเอียดแต่ละโฟลเดอร์
@@ -45,7 +42,7 @@ CP352005_68XXXXXXX-X/
 | รหัสงาน | หัวข้องาน | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01) |
-| **ASS02** | Assignment 2: Subnetting & Router Configuration | - | 🟡 In Progress | - |
+| **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02) |
 | **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
 
 ### 2. งานปฏิบัติการ (Laboratory)
@@ -60,46 +57,6 @@ CP352005_68XXXXXXX-X/
 | 1 | CCNA: Enterprise Networking, Security, and Automation | Cisco Networking Academy | ⚪ Not Started | - |
 
 *หมายเหตุสถานะ: 🟢 Completed (ส่งแล้ว) | 🟡 In Progress / Pending (กำลังดำเนินการ) | ⚪ Not Started (ยังไม่เริ่ม)*
-
----
-
-## 🚀 แนวทางและข้อกำหนดสำหรับนักศึกษา (Guidelines for Students)
-
-### 1. การสร้างและตั้งชื่อ Repository
-- ตั้งชื่อ Repository ตามรูปแบบที่รายวิชากำหนด: **`CP352005_<รหัสนักศึกษา>`**  
-  *ตัวอย่าง: `CP352005_683380999-9`*
-- ตั้งค่าการเข้าถึง (Repository Visibility) เป็น **`Public`** (เพื่อให้ผู้สอนและ TA เข้าตรวจงานได้)
-
-### 2. กฎการตั้งชื่อไฟล์และจัดระเบียบ
-- ห้ามใช้อักขระพิเศษหรือภาษาไทยในชื่อไฟล์และโฟลเดอร์ เช่น หลีกเลี่ยง `งาน1.pkt`, `งานใหม่(1).pdf`
-- แนะนำให้ใช้ตัวอักษรภาษาอังกฤษ ตัวเลข และเครื่องหมายขีดกลาง (`-`) หรือขีดล่าง (`_`) เท่านั้น
-  * ตัวอย่างที่ดี: `CP352005_ASS02_Report.pdf`, `Topology_Lab02.pkt`
-
-### 3. คำสั่ง Git พื้นฐานสำหรับการส่งงาน
-
-```bash
-# 1. Clone repository ของตนเองลงมาที่เครื่อง
-git clone https://github.com/<your-username>/CP352005_<your-student-id>.git
-cd CP352005_<your-student-id>
-
-# 2. นำไฟล์งานไปวางในโฟลเดอร์ที่ถูกต้อง เช่น ASSIGNMENTS/ASS01/
-
-# 3. ตรวจสอบสถานะการเปลี่ยนแปลง
-git status
-
-# 4. เพิ่มไฟล์เข้า staging area
-git add .
-
-# 5. Commit พร้อมระบุข้อความอธิบายการส่งงานที่ชัดเจน
-git commit -m "Submit Assignment 02: Report and Packet Tracer file"
-
-# 6. Push งานขึ้นสู่ GitHub
-git push origin main
-```
-
-### 4. ข้อพึงระวังและจริยธรรมทางวิชาการ (Academic Integrity)
-- **กำหนดส่ง (Deadline):** ระบบจะยึดเวลาตาม **Timestamp ของ Git Commit สุดท้าย** บน GitHub ก่อนเวลาสิ้นสุดการส่งงาน
-- **ความซื่อสัตย์:** งานทุกชิ้นต้องเป็นผลงานของตนเอง ห้ามคัดลอกไฟล์ Packet Tracer (`.pkt`) หรือรายงานของผู้อื่น การทุจริตจะมีผลต่อคะแนนความประพฤติและคะแนนรายวิชาตามเกณฑ์ของมหาวิทยาลัย
 
 ---
 
