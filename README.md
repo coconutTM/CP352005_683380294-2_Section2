@@ -26,7 +26,6 @@ CP352005_683380294-2_Section2/
 │   ├── LAB01/                    
 │   │   ├── Lab01_683380294_2.pkt
 │   │   └── Lab01_command_prompt_output_683380294_2.pdf
-│   │     
 │   └── LAB02/                    
 │       ├── Lab02_683380294_2.pkt
 │       └── Lab02_report_683380294-2.pdf
@@ -55,7 +54,7 @@ CP352005_683380294-2_Section2/
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF / PKT | 🟢 Completed  | [ดูงานในโฟลเดอร์](LABORATORY/Lab01) |
-| **LAB02** | Lab 2: IP Addressing & Configuration | - | ⚪ Not Started | - |
+| **LAB02** | Lab 2: IP Addressing & Configuration | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/Lab02) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
