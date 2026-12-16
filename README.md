@@ -15,7 +15,7 @@
 การจัดวางไฟล์และโฟลเดอร์ใน Repository ควรจัดหมวดหมู่ให้ชัดเจนและเป็นระเบียบ ดังนี้:
 
 ```text
-CP352005_68XXXXXXX-X_Section2/
+CP352005_683380294-2_Section2/
 ├── ASSIGNMENTS/
 │   ├── ASS01/
 │   │   └── CP352005_ASS01.pdf
@@ -23,10 +23,16 @@ CP352005_68XXXXXXX-X_Section2/
 │       ├── CP352005_ASS02.pdf
 │       └── Week1_Sample1.pkt
 ├── LABORATORY/
-│   └── LAB01/                    
+│   ├── LAB01/                    
+│   │   ├── Lab01_683380294_2.pkt
+│   │   └── Lab01_command_prompt_output_683380294_2.pdf
+│   │     
+│   └── LAB02/                    
+│       ├── Lab02_683380294_2.pkt
+│       └── Lab02_report_683380294-2.pdf
 ├── CERTIFICATE/
 ├── .gitignore 
-└──── README.md
+└── README.md
 ```
 
 ### รายละเอียดแต่ละโฟลเดอร์
