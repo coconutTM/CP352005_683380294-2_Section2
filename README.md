@@ -19,9 +19,12 @@ CP352005_683380294-2_Section2/
 ├── ASSIGNMENTS/
 │   ├── ASS01/
 │   │   └── CP352005_ASS01.pdf
-│   └── ASS02/
-│       ├── CP352005_ASS02.pdf
-│       └── Week1_Sample1.pkt
+│   ├── ASS02/
+│   │    ├── CP352005_ASS02.pdf
+│   │    └── Week1_Sample1.pkt
+│   └── ASS03/
+│       ├── [EDITED]week3_sample1.pkt
+│       └── network_assignment_3.pdf
 ├── LABORATORY/
 │   ├── LAB01/                    
 │   │   ├── Lab01_683380294_2.pkt
@@ -48,7 +51,7 @@ CP352005_683380294-2_Section2/
 | :---: | :--- | :---: | :---: | :---: |
 | **ASS01** | Assignment 1: Introduction to Network Topology | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS01) |
 | **ASS02** | Assignment 2: Subnetting & Router Configuration | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS02) |
-| **ASS03** | Assignment 3: Switching & VLANs | - | ⚪ Not Started | - |
+| **ASS03** | Assignment 3: Switching & VLANs | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](ASSIGNMENTS/ASS03) |
 
 ### 2. งานปฏิบัติการ (Laboratory)
 | รหัสแลป | หัวข้อปฏิบัติการ | ไฟล์ที่ส่ง | สถานะ | ลิงก์ตรวจงาน |
