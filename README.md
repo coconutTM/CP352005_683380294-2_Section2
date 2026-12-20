@@ -32,7 +32,7 @@ CP352005_683380294-2_Section2/
 │   ├── LAB02/                    
 │   │   ├── Lab02_683380294_2.pkt
 │   │   └── Lab02_report_683380294-2.pdf
-│   └── LAB02/                    
+│   └── LAB03/                    
 │       └── Lab03_683380294-2.pdf
 ├── CERTIFICATE/
 ├── .gitignore 
