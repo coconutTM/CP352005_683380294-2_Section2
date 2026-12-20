@@ -29,9 +29,11 @@ CP352005_683380294-2_Section2/
 │   ├── LAB01/                    
 │   │   ├── Lab01_683380294_2.pkt
 │   │   └── Lab01_command_prompt_output_683380294_2.pdf
+│   ├── LAB02/                    
+│   │   ├── Lab02_683380294_2.pkt
+│   │   └── Lab02_report_683380294-2.pdf
 │   └── LAB02/                    
-│       ├── Lab02_683380294_2.pkt
-│       └── Lab02_report_683380294-2.pdf
+│       └── Lab03_683380294-2.pdf
 ├── CERTIFICATE/
 ├── .gitignore 
 └── README.md
@@ -58,6 +60,7 @@ CP352005_683380294-2_Section2/
 | :---: | :--- | :---: | :---: | :---: |
 | **LAB01** | Lab 1: Basic Packet Tracer & Cable Types | PDF / PKT | 🟢 Completed  | [ดูงานในโฟลเดอร์](LABORATORY/Lab01) |
 | **LAB02** | Lab 2: IP Addressing & Configuration | PDF / PKT | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/Lab02) |
+| **LAB03** | Lab 3: MIME File Transfer over Router-on-a-Stick with Wireshark Analysis | PDF | 🟢 Completed | [ดูงานในโฟลเดอร์](LABORATORY/Lab03) |
 
 ### 3. ใบประกาศนียบัตร (Certificates)
 | ลำดับ | รายชื่อหลักสูตร / สถาบัน | สถาบันผู้ออกบัตร | สถานะ | เอกสารอ้างอิง |
